@@ -45,8 +45,9 @@ Core Functionality
    Navigate to `http://localhost:3000`
 
 
- <img width="1920" height="1080" alt="Screenshot (1096)" src="https://github.com/user-attachments/assets/e1a5aa65-2b7a-4df2-a12b-a377e71a573d" />
+ <img width="1920" height="886" alt="Screenshot (1095)" src="https://github.com/user-attachments/assets/5886c807-255d-4de4-9d6d-9f588ae251fb" />
 
+<img width="1920" height="832" alt="Screenshot (1097)" src="https://github.com/user-attachments/assets/c1b1558a-e576-4b0d-aea8-5eccf3543b3c" />
+<img width="795" height="833" alt="Screenshot (1099)" src="https://github.com/user-attachments/assets/3dd130cf-1f43-4810-b312-9cef56da5765" /><img width="618" height="793" alt="Screenshot (1100)" src="https://github.com/user-attachments/assets/dd1f589c-2d72-4d79-88f0-bcbd349a68f4" />
 
-<img width="1920" height="1080" alt="Screenshot (1098)" src="https://github.com/user-attachments/assets/f9ac4644-5333-4c6b-a725-4e10ba28a861" />
 
