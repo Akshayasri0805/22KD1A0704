@@ -202,9 +202,11 @@ All logs are sent to the remote evaluation service with structured data for comp
 - **Local Storage**: Fast data access
 - **Material-UI**: Optimized component library
 
- Future Enhancements
+ Future Enhancements<img width="1920" height="1080" alt="Screenshot (1096)" src="https://github.com/user-attachments/assets/e1a5aa65-2b7a-4df2-a12b-a377e71a573d" />
 
-Potential improvements for production use:
+
+Potential improvements for production use:<img width="1920" height="1080" alt="Screenshot (1098)" src="https://github.com/user-attachments/assets/f9ac4644-5333-4c6b-a725-4e10ba28a861" />
+
 - Backend API integration
 - User authentication
 - Database persistence
